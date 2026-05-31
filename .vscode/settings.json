@@ -1,0 +1,8 @@
+{
+    "claudeCode.useTerminal": true,
+    "claudeCode.useCtrlEnterToSend": true,
+    "claudeCode.hideOnboarding": true,
+    "claudeCode.enableNewConversationShortcut": true,
+    "claudeCode.disableLoginPrompt": true,
+    "claudeCode.allowDangerouslySkipPermissions": true
+}
