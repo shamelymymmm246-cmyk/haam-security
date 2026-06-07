@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html class="dark" dir="rtl" lang="ar">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Haam — الأكاديمية</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../haam.css"/>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary-container": "#05b046",
+            "on-background": "#e0e2ed",
+            "primary-fixed": "#d8e2ff",
+            "surface-bright": "#363942",
+            "on-surface-variant": "#c1c6d7",
+            "surface-container-lowest": "#0b0e16",
+            "tertiary-fixed-dim": "#ffb4aa",
+            "on-error-container": "#ffdad6",
+            "on-secondary": "#003911",
+            "on-tertiary": "#690003",
+            "on-tertiary-container": "#5c0002",
+            "tertiary": "#ffb4aa",
+            "on-secondary-fixed-variant": "#00531c",
+            "error-container": "#93000a",
+            "secondary": "#53e16f",
+            "on-tertiary-fixed": "#410001",
+            "tertiary-container": "#ff5545",
+            "inverse-surface": "#e0e2ed",
+            "secondary-fixed-dim": "#53e16f",
+            "background": "#10131b",
+            "outline-variant": "#414755",
+            "on-primary-fixed": "#001a41",
+            "on-secondary-container": "#003a11",
+            "on-surface": "#e0e2ed",
+            "surface": "#10131b",
+            "inverse-primary": "#005bc1",
+            "surface-variant": "#31353d",
+            "primary": "#adc6ff",
+            "surface-container-highest": "#31353d",
+            "on-primary": "#002e69",
+            "outline": "#8b90a0",
+            "inverse-on-surface": "#2d3039",
+            "on-error": "#690005",
+            "surface-container-high": "#272a32",
+            "on-secondary-fixed": "#002107",
+            "primary-container": "#4b8eff",
+            "surface-tint": "#adc6ff",
+            "surface-dim": "#10131b",
+            "on-primary-container": "#00285c",
+            "surface-container": "#1c2028",
+            "error": "#ffb4ab",
+            "primary-fixed-dim": "#adc6ff",
+            "tertiary-fixed": "#ffdad5",
+            "surface-container-low": "#181c23",
+            "on-primary-fixed-variant": "#004493",
+            "on-tertiary-fixed-variant": "#930005",
+            "secondary-fixed": "#72fe88"
+          },
+          "borderRadius": {
+            "sm": "0.25rem",
+            "DEFAULT": "0.5rem",
+            "md": "0.75rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "touch-target-min": "44px",
+            "card-padding": "20px",
+            "gutter": "16px",
+            "unit": "4px",
+            "margin-main": "24px"
+          },
+          "fontFamily": {
+            "headline-lg": ["Plus Jakarta Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "label-lg": ["Inter"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "body-lg": ["Inter"],
+            "body-md": ["Inter"]
+          },
+          "fontSize": {
+            "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+            "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+            "label-lg": ["15px", {"lineHeight": "20px", "fontWeight": "600"}],
+            "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+            "display-lg-mobile": ["34px", {"lineHeight": "42px", "fontWeight": "700"}],
+            "body-lg": ["20px", {"lineHeight": "30px", "fontWeight": "400"}],
+            "body-md": ["17px", {"lineHeight": "24px", "fontWeight": "400"}]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-body-md text-body-md antialiased">
+  <div class="ambient-bg"></div>
+
+  <header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-white/15 shadow-sm">
+    <div class="flex items-center justify-between px-margin-main h-16 w-full max-w-screen-xl mx-auto">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden border border-white/10">
+          <img alt="الملف الشخصي" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHwS3X31uo0lVCTvM3FLvNCovc2KTc3R4FogR3EabNGUdH1bFqMKZtSD1Zfp-lvl7RutFyYasIELDBDAeSIEbYEhS0j30ayNGX4QSraU8cm6Mvts-6Ig9wKc27ZRzBMTtFU-2_KM7wVAFGyGoJ9xoIrfyv94V30EzDZdMp92XoSENvRzS93fKFMyChO5jCkQ10vy1Akj2UY7UZUPf8aPyyYXJ87FeHt0efKt_KCNxWu6IoFruBfDcr25ZQQYod_TyvXeH9q0J2-Gs"/>
+        </div>
+      </div>
+      <h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary tracking-tight">حام</h1>
+      <button class="material-symbols-outlined text-primary hover:opacity-80 transition-opacity active:scale-95 duration-200">notifications</button>
+    </div>
+  </header>
+
+  <main class="pt-24 pb-32 px-margin-main max-w-screen-xl mx-auto">
+    <section class="mb-8">
+      <div class="glass-card p-6 rounded-xl flex items-center justify-between">
+        <div>
+          <h2 class="font-headline-md text-headline-md text-on-surface mb-1">أكاديمية الحماية</h2>
+          <p class="font-body-md text-on-surface-variant">لقد أكملت ٤ من أصل ١٢ درساً</p>
+        </div>
+        <div class="relative w-20 h-20 flex items-center justify-center">
+          <svg class="w-full h-full transform -rotate-90">
+            <circle class="text-white/10" cx="40" cy="40" fill="transparent" r="34" stroke="currentColor" stroke-width="8"></circle>
+            <circle class="text-secondary progress-ring-circle" cx="40" cy="40" fill="transparent" r="34" stroke="currentColor" stroke-dasharray="213.6" stroke-dashoffset="142" stroke-width="8"></circle>
+          </svg>
+          <span class="absolute font-headline-md text-secondary">33%</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="flex gap-3 mb-8 overflow-x-auto pb-2 no-scrollbar">
+      <button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-label-lg whitespace-nowrap">الكل</button>
+      <button class="glass-card text-on-surface px-6 py-2 rounded-full font-label-lg whitespace-nowrap">الخصوصية</button>
+      <button class="glass-card text-on-surface px-6 py-2 rounded-full font-label-lg whitespace-nowrap">كلمات المرور</button>
+      <button class="glass-card text-on-surface px-6 py-2 rounded-full font-label-lg whitespace-nowrap">الشبكات</button>
+    </div>
+
+    <div class="space-y-6">
+      <div class="glass-card rounded-xl overflow-hidden">
+        <div class="p-6">
+          <div class="flex items-start gap-4 mb-6">
+            <div class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center flex-shrink-0">
+              <span class="material-symbols-outlined text-primary text-4xl">vibration</span>
+            </div>
+            <div class="flex-grow">
+              <div class="flex justify-between items-start">
+                <h3 class="font-headline-md text-headline-md text-on-surface leading-tight">كيفية تفعيل التحقق الثنائي (2FA)</h3>
+                <span class="bg-primary/20 text-primary px-3 py-1 rounded-full text-xs font-bold">قيد التنفيذ</span>
+              </div>
+              <p class="font-body-md text-on-surface-variant mt-1">احمِ حساباتك بطبقة أمان إضافية لمنع الاختراقات.</p>
+            </div>
+          </div>
+          <div class="space-y-4">
+            <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/5 cursor-pointer hover:bg-white/10 transition-colors" onclick="toggleCheck(this)">
+              <div class="w-8 h-8 rounded-full border-2 border-primary flex items-center justify-center check-box transition-all">
+                <span class="material-symbols-outlined text-primary opacity-0 text-xl check-icon">check</span>
+              </div>
+              <span class="font-body-lg text-on-surface">تحميل تطبيق المصادقة (Authenticator)</span>
+            </div>
+            <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/5 cursor-pointer hover:bg-white/10 transition-colors" onclick="toggleCheck(this)">
+              <div class="w-8 h-8 rounded-full border-2 border-primary flex items-center justify-center check-box transition-all">
+                <span class="material-symbols-outlined text-primary opacity-0 text-xl check-icon">check</span>
+              </div>
+              <span class="font-body-lg text-on-surface">مسح رمز الـ QR الخاص بالحساب</span>
+            </div>
+            <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/5 cursor-pointer hover:bg-white/10 transition-colors" onclick="toggleCheck(this)">
+              <div class="w-8 h-8 rounded-full border-2 border-primary flex items-center justify-center check-box transition-all">
+                <span class="material-symbols-outlined text-primary opacity-0 text-xl check-icon">check</span>
+              </div>
+              <span class="font-body-lg text-on-surface">حفظ رموز النسخ الاحتياطي في مكان آمن</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-card rounded-xl overflow-hidden opacity-80">
+        <div class="p-6">
+          <div class="flex items-start gap-4 mb-6">
+            <div class="w-16 h-16 rounded-2xl bg-secondary/10 flex items-center justify-center flex-shrink-0">
+              <span class="material-symbols-outlined text-secondary text-4xl">key</span>
+            </div>
+            <div class="flex-grow">
+              <div class="flex justify-between items-start">
+                <h3 class="font-headline-md text-headline-md text-on-surface leading-tight">إنشاء كلمات مرور قوية</h3>
+                <span class="bg-secondary/20 text-secondary px-3 py-1 rounded-full text-xs font-bold">مكتمل</span>
+              </div>
+              <p class="font-body-md text-on-surface-variant mt-1">تعلم سر صياغة كلمات مرور لا يمكن تخمينها.</p>
+            </div>
+          </div>
+          <div class="flex items-center justify-center py-2">
+            <span class="text-secondary font-label-lg flex items-center gap-2">
+              <span class="material-symbols-outlined" style="font-variation-settings:'FILL'1">check_circle</span>
+              تم إكمال هذا الدرس بنجاح
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-card rounded-xl overflow-hidden">
+        <img alt="رسم أمني" class="w-full h-48 object-cover border-b border-white/10" data-alt="Digital security illustration" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGGPTPA2iQeKNO0kiGuWqNUDLl4X8A0hk-GjHOD9JxF9x66aBOexROxvBcHJxLZ0hrNGRrI0S4kqYMi2T7yhAIRigToNrpvj2cO-zEiXrCOqmzPhCbilNuvjIEEJJNv-rVYNunukPIyXRcA4lMwMr7O3HFXM1qSi28J52UB6Kl0NSiaPLue3_Y6Z_24dxiZwMbJTMtjHkrLuy3I74ATO7ufLtkW7P1l0b7ZdQo-flcrR4N9m1azTZkXhhxOGk2_AV9NWU0-Ew_bYI"/>
+        <div class="p-6">
+          <div class="flex items-start gap-4">
+            <div class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center flex-shrink-0">
+              <span class="material-symbols-outlined text-primary text-4xl">vpn_lock</span>
+            </div>
+            <div class="flex-grow">
+              <h3 class="font-headline-md text-headline-md text-on-surface leading-tight">لماذا تحتاج إلى VPN؟</h3>
+              <p class="font-body-md text-on-surface-variant mt-1">تأمين اتصالك عند استخدام شبكات الواي فاي العامة.</p>
+            </div>
+            <button class="bg-primary text-on-primary px-4 py-2 rounded-xl font-label-lg self-center">ابدأ</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <nav class="fixed bottom-0 w-full z-50 rounded-t-xl bg-surface/80 backdrop-blur-2xl border-t border-white/15 shadow-lg">
+    <div class="flex justify-around items-center h-touch-target-min pb-safe px-gutter w-full max-w-screen-xl mx-auto py-3">
+      <a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-white/5 transition-colors active:scale-90 duration-200 cursor-pointer" href="../haam_dashboard/code.html">
+        <span class="material-symbols-outlined">dashboard</span>
+        <span class="font-label-lg text-[10px] mt-1">الرئيسية</span>
+      </a>
+      <a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-white/5 transition-colors active:scale-90 duration-200 cursor-pointer" href="../network_shield/code.html">
+        <span class="material-symbols-outlined">language</span>
+        <span class="font-label-lg text-[10px] mt-1">الشبكة</span>
+      </a>
+      <a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-white/5 transition-colors active:scale-90 duration-200 cursor-pointer" href="../secure_file_vault/code.html">
+        <span class="material-symbols-outlined">lock</span>
+        <span class="font-label-lg text-[10px] mt-1">الخزنة</span>
+      </a>
+      <a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-white/5 transition-colors active:scale-90 duration-200 cursor-pointer" href="../firewall_threat_shield/code.html">
+        <span class="material-symbols-outlined">shield</span>
+        <span class="font-label-lg text-[10px] mt-1">الحماية</span>
+      </a>
+      <a class="flex flex-col items-center justify-center text-secondary font-bold active:scale-90 duration-200 cursor-pointer" href="../security_academy/code.html">
+        <span class="material-symbols-outlined" style="font-variation-settings:'FILL'1">school</span>
+        <span class="font-label-lg text-[10px] mt-1">الأكاديمية</span>
+      </a>
+    </div>
+  </nav>
+
+  <script>
+    function toggleCheck(el) {
+      const checkBox = el.querySelector('.check-box');
+      const checkIcon = el.querySelector('.check-icon');
+      if (checkBox.classList.contains('bg-secondary')) {
+        checkBox.classList.remove('bg-secondary', 'border-secondary');
+        checkBox.classList.add('border-primary');
+        checkIcon.classList.add('opacity-0');
+        el.classList.remove('bg-secondary/10');
+      } else {
+        checkBox.classList.add('bg-secondary', 'border-secondary');
+        checkBox.classList.remove('border-primary');
+        checkIcon.classList.remove('opacity-0');
+        checkIcon.classList.add('text-white');
+        el.classList.add('bg-secondary/10');
+        el.style.transform = 'scale(0.98)';
+        setTimeout(() => { el.style.transform = 'scale(1)'; }, 100);
+      }
+    }
+
+    const scrollContainer = document.querySelector('.no-scrollbar');
+    if (scrollContainer) {
+      scrollContainer.addEventListener('wheel', (evt) => {
+        evt.preventDefault();
+        scrollContainer.scrollLeft += evt.deltaY;
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html class="dark" dir="rtl" lang="ar">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Haam — الخزنة</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../haam.css"/>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary-container": "#05b046",
+            "on-background": "#e0e2ed",
+            "primary-fixed": "#d8e2ff",
+            "surface-bright": "#363942",
+            "on-surface-variant": "#c1c6d7",
+            "surface-container-lowest": "#0b0e16",
+            "tertiary-fixed-dim": "#ffb4aa",
+            "on-error-container": "#ffdad6",
+            "on-secondary": "#003911",
+            "on-tertiary": "#690003",
+            "on-tertiary-container": "#5c0002",
+            "tertiary": "#ffb4aa",
+            "on-secondary-fixed-variant": "#00531c",
+            "error-container": "#93000a",
+            "secondary": "#53e16f",
+            "on-tertiary-fixed": "#410001",
+            "tertiary-container": "#ff5545",
+            "inverse-surface": "#e0e2ed",
+            "secondary-fixed-dim": "#53e16f",
+            "background": "#10131b",
+            "outline-variant": "#414755",
+            "on-primary-fixed": "#001a41",
+            "on-secondary-container": "#003a11",
+            "on-surface": "#e0e2ed",
+            "surface": "#10131b",
+            "inverse-primary": "#005bc1",
+            "surface-variant": "#31353d",
+            "primary": "#adc6ff",
+            "surface-container-highest": "#31353d",
+            "on-primary": "#002e69",
+            "outline": "#8b90a0",
+            "inverse-on-surface": "#2d3039",
+            "on-error": "#690005",
+            "surface-container-high": "#272a32",
+            "on-secondary-fixed": "#002107",
+            "primary-container": "#4b8eff",
+            "surface-tint": "#adc6ff",
+            "surface-dim": "#10131b",
+            "on-primary-container": "#00285c",
+            "surface-container": "#1c2028",
+            "error": "#ffb4ab",
+            "primary-fixed-dim": "#adc6ff",
+            "tertiary-fixed": "#ffdad5",
+            "surface-container-low": "#181c23",
+            "on-primary-fixed-variant": "#004493",
+            "on-tertiary-fixed-variant": "#930005",
+            "secondary-fixed": "#72fe88"
+          },
+          "borderRadius": {
+            "sm": "0.25rem",
+            "DEFAULT": "0.5rem",
+            "md": "0.75rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "touch-target-min": "44px",
+            "card-padding": "20px",
+            "gutter": "16px",
+            "unit": "4px",
+            "margin-main": "24px"
+          },
+          "fontFamily": {
+            "headline-lg": ["Plus Jakarta Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "label-lg": ["Inter"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "body-lg": ["Inter"],
+            "body-md": ["Inter"]
+          },
+          "fontSize": {
+            "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+            "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+            "label-lg": ["15px", {"lineHeight": "20px", "fontWeight": "600"}],
+            "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+            "display-lg-mobile": ["34px", {"lineHeight": "42px", "fontWeight": "700"}],
+            "body-lg": ["20px", {"lineHeight": "30px", "fontWeight": "400"}],
+            "body-md": ["17px", {"lineHeight": "24px", "fontWeight": "400"}]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-body-md text-body-md antialiased">
+  <div class="ambient-bg"></div>
+
+  <header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-white/15 shadow-sm">
+    <div class="flex items-center justify-between px-margin-main h-16 w-full max-w-screen-xl mx-auto">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden border border-white/10">
+          <img alt="الملف الشخصي" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpLbmwzumb_WSmmIe8mtszCB4o1s7Nl5GUpnxCi40AUDPuDMWcr-PxGfw7tDRhsJ7owy-Itrr1E9fsXWIYwZsqxXcXuxDezj_StHswv3Xks_wIPyPULvGPIi9WFGe5UyDDmFosv18CgblmwUqzn7oWq7k--9QSSFOGMHrgDa9JxkC8ixRYFC8zEDVbpdPBQbpFYnYTXib5wATecqgrbfCcaZ4p3wcWSJeTl6niNUN5lXOuOrVEQ7PZeAh1ly_EhoASdWbB4ufUY5g"/>
+        </div>
+      </div>
+      <h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary tracking-tight">حام</h1>
+      <button class="material-symbols-outlined text-primary hover:opacity-80 transition-opacity active:scale-95 duration-200">notifications</button>
+    </div>
+  </header>
+
+  <main class="pt-24 pb-32 px-margin-main max-w-screen-xl mx-auto">
+    <section class="mb-8">
+      <div class="glass-card p-6 rounded-xl flex flex-col items-center text-center">
+        <div class="relative w-32 h-32 mb-4">
+          <svg class="w-full h-full transform -rotate-90">
+            <circle class="text-white/10" cx="64" cy="64" fill="transparent" r="56" stroke="currentColor" stroke-width="8"></circle>
+            <circle class="text-secondary" cx="64" cy="64" fill="transparent" r="56" stroke="currentColor" stroke-dasharray="351.8" stroke-dashoffset="35.18" stroke-width="8"></circle>
+          </svg>
+          <div class="absolute inset-0 flex flex-col items-center justify-center">
+            <span class="font-headline-md text-headline-md text-on-background">90%</span>
+            <span class="text-[12px] opacity-60 uppercase font-bold tracking-widest">آمن</span>
+          </div>
+        </div>
+        <h2 class="font-headline-md text-headline-md mb-2">الخزنة محمية</h2>
+        <p class="text-on-surface-variant max-w-[280px]">جميع ملفاتك مشفرة بتقنية AES-256 المتطورة.</p>
+      </div>
+    </section>
+
+    <section class="grid grid-cols-2 gap-gutter mb-8">
+      <div class="glass-card p-5 rounded-xl flex flex-col gap-3 active:scale-95 transition-transform duration-200 cursor-pointer">
+        <div class="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center">
+          <span class="material-symbols-outlined text-primary text-[28px]" style="font-variation-settings:'FILL'1">image</span>
+        </div>
+        <div>
+          <h3 class="font-label-lg text-label-lg">الصور</h3>
+          <p class="text-[13px] text-on-surface-variant">124 ملف</p>
+        </div>
+        <div class="flex justify-end">
+          <span class="material-symbols-outlined text-secondary text-[20px]" style="font-variation-settings:'FILL'1">lock</span>
+        </div>
+      </div>
+      <div class="glass-card p-5 rounded-xl flex flex-col gap-3 active:scale-95 transition-transform duration-200 cursor-pointer">
+        <div class="w-12 h-12 rounded-lg bg-secondary/20 flex items-center justify-center">
+          <span class="material-symbols-outlined text-secondary text-[28px]" style="font-variation-settings:'FILL'1">description</span>
+        </div>
+        <div>
+          <h3 class="font-label-lg text-label-lg">المستندات</h3>
+          <p class="text-[13px] text-on-surface-variant">42 ملف</p>
+        </div>
+        <div class="flex justify-end">
+          <span class="material-symbols-outlined text-secondary text-[20px]" style="font-variation-settings:'FILL'1">lock</span>
+        </div>
+      </div>
+      <div class="glass-card p-5 rounded-xl flex flex-col gap-3 active:scale-95 transition-transform duration-200 cursor-pointer col-span-2">
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-lg bg-tertiary/20 flex items-center justify-center">
+            <span class="material-symbols-outlined text-tertiary text-[28px]" style="font-variation-settings:'FILL'1">video_library</span>
+          </div>
+          <div class="flex-1">
+            <h3 class="font-label-lg text-label-lg">مقاطع الفيديو</h3>
+            <p class="text-[13px] text-on-surface-variant">8 ملفات مخفية</p>
+          </div>
+          <span class="material-symbols-outlined text-secondary" style="font-variation-settings:'FILL'1">lock</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="mb-8">
+      <h4 class="font-label-lg text-label-lg mb-4 px-1">الملفات المضافة حديثاً</h4>
+      <div class="flex flex-col gap-3">
+        <div class="glass-card p-4 rounded-xl flex items-center justify-between group">
+          <div class="flex items-center gap-4">
+            <div class="w-10 h-10 rounded bg-white/5 flex items-center justify-center overflow-hidden">
+              <img alt="ملف مشفر" class="w-full h-full object-cover blur-sm opacity-50" data-alt="Digital circuit board close-up" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDF8hbQ9PRrqe1p058clsN-p8QsV1aE4PXVW8S7fIMzXRoljiriPqmQZU3M_2WX7OVJKljutDFHzmJl2bLAyMjd3pV_ZOx_HGfjfgQLfZT5nqBWwzrrAqJIREAjnKaBKjdQ5rHeq-bd5B5CuYMe-6VMkvJ2Khk1G-2D4wonRwnfIiMW-irxhiTbfysi7r6eXDvMmGzPD_OhhblE5f-d53lUG7vf9aPOXAE7rEAOWCIdkUaOIYPGQkMEwKprgloWYjOFBqX6uawujlQ"/>
+            </div>
+            <div>
+              <p class="font-body-md text-on-background leading-none mb-1">IMG_2024_Passport.jpg</p>
+              <p class="text-[12px] text-on-surface-variant">تم التشفير قبل ساعتين</p>
+            </div>
+          </div>
+          <span class="material-symbols-outlined text-on-surface-variant opacity-40">more_vert</span>
+        </div>
+        <div class="glass-card p-4 rounded-xl flex items-center justify-between group">
+          <div class="flex items-center gap-4">
+            <div class="w-10 h-10 rounded bg-white/5 flex items-center justify-center">
+              <span class="material-symbols-outlined text-primary">picture_as_pdf</span>
+            </div>
+            <div>
+              <p class="font-body-md text-on-background leading-none mb-1">Tax_Report_2023.pdf</p>
+              <p class="text-[12px] text-on-surface-variant">تم التشفير أمس</p>
+            </div>
+          </div>
+          <span class="material-symbols-outlined text-on-surface-variant opacity-40">more_vert</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="fixed bottom-24 left-0 right-0 px-margin-main z-40 pointer-events-none">
+    <button class="pointer-events-auto w-full bg-primary-container text-on-primary-container h-14 rounded-full flex items-center justify-center gap-3 shadow-lg shadow-primary/20 active:scale-95 transition-transform duration-200">
+      <span class="material-symbols-outlined" style="font-variation-settings:'FILL'1">add_moderator</span>
+      <span class="font-label-lg text-label-lg">تأمين ملف</span>
+    </button>
+  </div>
+
+  <nav class="fixed bottom-0 w-full z-50 rounded-t-xl bg-surface/80 backdrop-blur-2xl border-t border-white/15 shadow-lg">
+    <div class="flex justify-around items-center h-touch-target-min pb-safe px-gutter w-full max-w-screen-xl mx-auto py-3">
+      <a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-white/5 transition-colors active:scale-90 duration-200 cursor-pointer" href="../haam_dashboard/code.html">
+        <span class="material-symbols-outlined">dashboard</span>
+        <span class="font-label-lg text-[10px] mt-1">الرئيسية</span>
+      </a>
+      <a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-white/5 transition-colors active:scale-90 duration-200 cursor-pointer" href="../network_shield/code.html">
+        <span class="material-symbols-outlined">language</span>
+        <span class="font-label-lg text-[10px] mt-1">الشبكة</span>
+      </a>
+      <a class="flex flex-col items-center justify-center text-secondary font-bold active:scale-90 duration-200 cursor-pointer" href="../secure_file_vault/code.html">
+        <span class="material-symbols-outlined" style="font-variation-settings:'FILL'1">lock</span>
+        <span class="font-label-lg text-[10px] mt-1">الخزنة</span>
+      </a>
+      <a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-white/5 transition-colors active:scale-90 duration-200 cursor-pointer" href="../firewall_threat_shield/code.html">
+        <span class="material-symbols-outlined">shield</span>
+        <span class="font-label-lg text-[10px] mt-1">الحماية</span>
+      </a>
+      <a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-white/5 transition-colors active:scale-90 duration-200 cursor-pointer" href="../security_academy/code.html">
+        <span class="material-symbols-outlined">school</span>
+        <span class="font-label-lg text-[10px] mt-1">الأكاديمية</span>
+      </a>
+    </div>
+  </nav>
+
+  <script>
+    document.addEventListener('mousemove', (e) => {
+      const body = document.body;
+      const x = (e.clientX / window.innerWidth) * 100;
+      const y = (e.clientY / window.innerHeight) * 100;
+      body.style.setProperty('--mouse-x', `${x}%`);
+      body.style.setProperty('--mouse-y', `${y}%`);
+    });
+  </script>
+</body>
+</html>
